@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: rgba(255, 255, 255, 0.87);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+  background-attachment: fixed;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #f093fb;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+button {
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  box-shadow: 0 4px 15px rgba(118, 75, 162, 0.4);
+}
+
+.form-control, .form-select {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus, .form-select:focus {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-color: #667eea;
+  color: #fff;
+  box-shadow: 0 0 0 0.25rem rgba(102, 126, 234, 0.25);
+}
+
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.spinner-border {
+  width: 3rem;
+  height: 3rem;
+}
+
+.movie-form-modal .form-control {
+  border: 2px solid #b5b5b5;
+  background-color: #ffffff;
+  color: #000;
+}
+
+.movie-form-modal .form-control:focus {
+  border-color: #6f5cff; /* matches your purple theme */
+  box-shadow: none;
+}
+
+.movie-form-modal .modal-header {
+  background: linear-gradient(90deg, #5f4b8b, #8b5cf6);
+  color: white;
+  border-bottom: none;
+}
+
+.movie-form-modal {
+  color: #1f2937; /* dark text */
+}
+
+/* Info rows (date, runtime, ratings) */
+.movie-form-modal .movie-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  border: 1px solid #cfcfe6;
+  border-radius: 6px;
+  padding: 8px 12px;
+  background-color: #fafafe;
+
+  color: #1f2937;
+}
+
+/* Icons */
+.movie-form-modal .movie-meta i {
+  font-size: 1.1rem;
+  color: #6f5cff;
+}
+
+/* Overview & cast boxes */
+.movie-form-modal .movie-info > div {
+  border: 1px solid #cfcfe6;
+  border-radius: 6px;
+  padding: 10px 12px;
+  background-color: #fafafe;
+  color: #1f2937;
+}
