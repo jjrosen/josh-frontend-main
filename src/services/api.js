@@ -14,7 +14,7 @@ export const moviesApi = {
   getById: (id) => api.get(`/movies/${id}.json`),
   create: (movieData) => api.post("/movies.json", movieData),
   update: (id, movieData) => api.patch(`/movies/${id}.json`, movieData),
-  delete: (id) => api.delete(`/movies/${id}.son`),
+  delete: (id) => api.delete(`/movies/${id}.json`),
 };
 
 export const genresApi = {

@@ -61,7 +61,14 @@ function MovieList({ onSelectMovie, onEditMovie, onDeleteMovie }) {
         {movies.map((movie) => (
           <div key={movie.id} className="col-6 col-md-4 col-lg-3 col-xl-2">
             <div className="movie-card">
-              <div className="movie-poster" onClick={() => onSelectMovie(movie)}>
+              <div 
+                className="movie-poster" 
+                onClick={() => onSelectMovie(movie)}
+                onKeyDown={(e) => e.key === 'Enter' && onSelectMovie(movie)}
+                role="button"
+                tabIndex={0}
+                aria-label={`View details for ${movie.name}`}
+              >
                 {movie.poster ? (
                   <img src={movie.poster} alt={movie.name} />
                 ) : (
