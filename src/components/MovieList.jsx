@@ -1,14 +1,14 @@
 import { useState, useEffect } from 'react';
 import { moviesApi } from '../services/api';
 
-function MovieList({ onSelectMovie, onEditMovie, onDeleteMovie }) {
+function MovieList({ onSelectMovie, onEditMovie, onDeleteMovie, refreshTrigger }) {
   const [movies, setMovies] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
 
   useEffect(() => {
     loadMovies();
-  }, []);
+  }, [refreshTrigger]);
 
   const loadMovies = async () => {
     try {

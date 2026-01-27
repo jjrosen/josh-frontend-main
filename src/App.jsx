@@ -83,10 +83,10 @@ function App() {
                 <div className="container-fluid">
                   <h2 className="page-title">Popular Movies</h2>
                   <MovieList
-                    key={refreshKey}
                     onSelectMovie={handleSelectMovie}
                     onEditMovie={handleEditMovie}
                     onDeleteMovie={handleSaveMovie}
+                    refreshTrigger={refreshKey}
                   />
                 </div>
               }
